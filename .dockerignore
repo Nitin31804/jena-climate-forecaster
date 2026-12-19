@@ -11,5 +11,4 @@ venv
 *.ipynb
 artifacts
 test-results
-Project_Study_Guide.txt
 pytest-cache-files-*
